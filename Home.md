@@ -1,5 +1,5 @@
 <h1 align="center">
-  Modderz Android app
+  Modderz Android app style guide
   </h1>
 <a >
     <img src="https://github.com/thePlebDev/Modderz-style-guide/assets/47083513/264372d7-3802-4a75-b7f5-0d1b29bf40f9" alt="Modderz logo" title="Modderz " align="right" height="60" />
