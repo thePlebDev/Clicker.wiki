@@ -9,7 +9,7 @@
 </a>
 
 <h3 align="center">
-  <i align="center">Twitch's unoffical mobile modview style guide 🚀</i>
+  <i align="center">Twitch's unoffical mobile Android modview 🚀</i>
 </h3>
 
 <h4 align="center">
