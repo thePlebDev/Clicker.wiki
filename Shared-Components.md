@@ -9,7 +9,7 @@
 </a>
 
 <h3 align="center">
-  <i align="center">documentation for all Composable inside of SharedComponents</i>
+  <i align="center">Documentation for all Composable inside of SharedComponents</i>
 </h3>
 
 
