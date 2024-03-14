@@ -23,4 +23,9 @@
 ## GitHub Code:
 - [HERE](https://github.com/thePlebDev/Clicker)
 
+## Table Of Content
+
+- [SharedComponents](https://github.com/thePlebDev/Clicker/wiki/Shared-Components)
+
+
 
