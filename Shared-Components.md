@@ -1,11 +1,11 @@
 <h1 align="center">
   Shared Components
   </h1>
-<a href="https://aimeos.org/">
-    <img src="https://github.com/thePlebDev/Modderz-style-guide/assets/47083513/264372d7-3802-4a75-b7f5-0d1b29bf40f9" alt="Aimeos logo" title="Aimeos" align="right" height="60" />
+<a >
+    <img src="https://github.com/thePlebDev/Modderz-style-guide/assets/47083513/264372d7-3802-4a75-b7f5-0d1b29bf40f9" alt="Modderz logo" title="Modderz " align="right" height="60" />
 </a>
-<a href="https://aimeos.org/">
-    <img src="https://github.com/thePlebDev/Modderz-style-guide/assets/47083513/264372d7-3802-4a75-b7f5-0d1b29bf40f9" alt="Aimeos logo" title="Aimeos" align="left" height="60" />
+<a >
+    <img src="https://github.com/thePlebDev/Modderz-style-guide/assets/47083513/264372d7-3802-4a75-b7f5-0d1b29bf40f9" alt="Modderz logo" title="Modderz " align="left" height="60" />
 </a>
 
 <h3 align="center">
