@@ -28,6 +28,7 @@
 - [SharedComponents](https://github.com/thePlebDev/Clicker/wiki/Shared-Components)
 - [SharedScopes](https://github.com/thePlebDev/Clicker/wiki/Shared-Scopes)
     - [DualButtonNavigationBottomBarRow](https://github.com/thePlebDev/Clicker/wiki/Shared-Scopes#DualButtonNavigationBottomBarRow)
+- [Buttons](https://github.com/thePlebDev/Clicker/wiki/Buttons)
 
 
 
