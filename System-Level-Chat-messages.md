@@ -33,7 +33,7 @@
 - [ReSub Message](#ReSubMessage)
 - [Sub Messages](#SubMessages)
 - [AnonGift Messages](#AnonGiftMessages)
-- [Gift Messages](#GiftMessages)
+- [GiftSub Messages](#GiftMessages)
 - [Join Messages](#JoinMessage)
 
 
@@ -151,13 +151,14 @@ with(chatScope){
     )
 }
 ```
-## GiftMessages<a name="GiftMessages"></a>
+## GiftSubMessages <a name="GiftMessages"></a>
 - GiftSubMessages is a wrapper composable around the internal SystemMessageBox class
 - Composable function meant to display a message to the user once a [USERNOTICE tags](https://dev.twitch.tv/docs/irc/tags/#usernotice-tags) of ***subgift***
 
 - UI demonstration with code below:
 
-<img width="354" alt="AnonGiftMessages" src="https://github.com/thePlebDev/Clicker/assets/47083513/26d0c490-f433-46b4-b381-29037f78c0f">
+<img width="354" alt="AnonGiftMessages" src="https://github.com/thePlebDev/Clicker/assets/47083513/531fe6d0-ff93-4765-98f3-3d40de8daa83">
+
 
 ```kotlin
 val titleFontSize = MaterialTheme.typography.headlineMedium.fontSize
