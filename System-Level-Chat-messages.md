@@ -64,6 +64,8 @@
 ```kotlin
 val titleFontSize = MaterialTheme.typography.headlineMedium.fontSize
 val messageFontSize = MaterialTheme.typography.headlineSmall.fontSize
+val chatScope = remember(){ ChatScope(titleFontSize,messageFontSize) }
+
 with(chatScope){
     NoticeMessages(
       systemMessage="",
@@ -86,6 +88,7 @@ with(chatScope){
 ```kotlin
 val titleFontSize = MaterialTheme.typography.headlineMedium.fontSize
 val messageFontSize = MaterialTheme.typography.headlineSmall.fontSize
+val chatScope = remember(){ ChatScope(titleFontSize,messageFontSize) }
 with(chatScope){
     AnnouncementMessages(
         message = "${twitchUser.displayName}: ${twitchUser.systemMessage}"
@@ -104,6 +107,7 @@ with(chatScope){
 ```kotlin
 val titleFontSize = MaterialTheme.typography.headlineMedium.fontSize
 val messageFontSize = MaterialTheme.typography.headlineSmall.fontSize
+val chatScope = remember(){ ChatScope(titleFontSize,messageFontSize) }
 with(chatScope){
     ReSubMessage(
        systemMessage = twitchUser.systemMessage,
@@ -124,6 +128,7 @@ with(chatScope){
 ```kotlin
 val titleFontSize = MaterialTheme.typography.headlineMedium.fontSize
 val messageFontSize = MaterialTheme.typography.headlineSmall.fontSize
+val chatScope = remember(){ ChatScope(titleFontSize,messageFontSize) }
 with(chatScope){
     SubMessages(
       systemMessage = twitchUser.systemMessage,
@@ -144,6 +149,7 @@ with(chatScope){
 ```kotlin
 val titleFontSize = MaterialTheme.typography.headlineMedium.fontSize
 val messageFontSize = MaterialTheme.typography.headlineSmall.fontSize
+val chatScope = remember(){ ChatScope(titleFontSize,messageFontSize) }
 with(chatScope){
     AnonGiftMessages(
         message = twitchUser.userType,
@@ -163,6 +169,7 @@ with(chatScope){
 ```kotlin
 val titleFontSize = MaterialTheme.typography.headlineMedium.fontSize
 val messageFontSize = MaterialTheme.typography.headlineSmall.fontSize
+val chatScope = remember(){ ChatScope(titleFontSize,messageFontSize) }
 with(chatScope){
     GiftSubMessages(
         message = twitchUser.userType,
@@ -182,6 +189,7 @@ is shown after the [Joining a Chat Room](https://dev.twitch.tv/docs/irc/join-cha
 ```kotlin
 val titleFontSize = MaterialTheme.typography.headlineMedium.fontSize
 val messageFontSize = MaterialTheme.typography.headlineSmall.fontSize
+val chatScope = remember(){ ChatScope(titleFontSize,messageFontSize) }
 with(chatScope){
     JoinMessage(
        message = twitchUser.userType ?:""
