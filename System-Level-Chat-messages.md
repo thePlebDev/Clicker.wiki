@@ -1,5 +1,5 @@
 <h1 align="center">
-  Button style guide and Library
+  System Level Chat messages
   </h1>
 <a >
     <img src="https://github.com/thePlebDev/Modderz-style-guide/assets/47083513/264372d7-3802-4a75-b7f5-0d1b29bf40f9" alt="Modderz logo" title="Modderz " align="right" height="60" />
@@ -48,7 +48,7 @@
 
 ## ChatScope<a name="ChatScope"></a>
 - All [System level chats](#system) used through this application are surrounded by a ChatScope class. This follows the pattern described by [Bumble tech design system article](https://medium.com/bumble-tech/refining-compose-api-for-design-systems-d652e2c2eac3)
-- The entire library of Button components can be found [HERE](#library)
+- The entire library of System level components can be found [HERE](#library)
 
 
 ## NoticeMessages<a name="NoticeMessages"></a>
