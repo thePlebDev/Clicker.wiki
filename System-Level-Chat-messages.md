@@ -35,6 +35,7 @@
 - [AnonGift Messages](#AnonGiftMessages)
 - [GiftSub Messages](#GiftMessages)
 - [Join Messages](#JoinMessage)
+- [ChatErrorMessage ](#ChatErrorMessage )
 
 
 ## System level chats <a name="system"></a>
@@ -197,6 +198,24 @@ with(chatScope){
 }
 ```
 
+## ChatErrorMessage <a name="ChatErrorMessage"></a>
+- ChatErrorMessage is a composable meant to signify to the user that an error has occurred relating to chat, ie, the intended action has not taken place
+
+- UI demonstration with code below:
+
+<img width="354" alt="chatErrorMessage" src="https://github.com/thePlebDev/Clicker/assets/47083513/ac969780-8a28-445d-8877-b583e4c9953f">
+
+```kotlin
+val titleFontSize = MaterialTheme.typography.headlineMedium.fontSize
+val messageFontSize = MaterialTheme.typography.headlineSmall.fontSize
+val chatScope = remember(){ ChatScope(titleFontSize,messageFontSize) }
+with(chatScope){
+    ChatErrorMessage(
+         message = twitchChatMessage.userType ?:""
+    )
+}
+```
+
 
 ## Entire System level chats library <a name="library"></a>
 
@@ -342,6 +361,72 @@ class ChatScope(
     fun JoinMessage(message: String) {
         SimpleText(message = message)
     }
+
+     /**
+     * ChatErrorMessage is a composable meant to signify to the user that an error has occurred relating to chat, ie, the intended
+     * action has not taken place
+     * 
+     * @param message a String meant to display the error information to the user
+     * */
+    @Composable
+    fun ChatErrorMessage(
+        message:String
+    ){
+
+        val sideFade = Brush.horizontalGradient(
+            listOf(
+                Color.Red, Color.Red.copy(alpha = 0.8f), Color.Red.copy(alpha = 0.6f),
+                Color.Red.copy(alpha = 0.4f), Color.Red.copy(alpha = 0.2f), Color.Red.copy(alpha = 0.0f)
+            ),
+            startX = 0.0f,
+            endX = 130.0f
+        )
+        Box(
+            modifier = Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.primary)
+        ){
+            Spacer(modifier = Modifier.align(Alignment.CenterStart)
+                .width(130.dp)
+                .fadingEdge(sideFade)
+                .clip(RoundedCornerShape(4.dp))
+                .background(Color.Red)
+                .height(80.dp)
+
+            )
+            Row(){
+                Spacer(modifier = Modifier
+                    .height(80.dp)
+
+                )
+                Spacer(modifier = Modifier
+                    .width(17.dp)
+                )
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically){
+                        Text("Error", color = MaterialTheme.colorScheme.onPrimary,fontSize=titleFontSize)
+                        Spacer(modifier = Modifier
+                            .width(6.dp)
+                        )
+                        Icon(
+                            painter = painterResource(id = R.drawable.error_outline_24),
+                            contentDescription = "Chat error",
+                            tint = Color.Red,
+                            modifier = Modifier.size(20.dp)
+                        )
+                    }
+
+                    Text(message, color = MaterialTheme.colorScheme.onPrimary,fontSize=messageFontSize)
+                }
+            }
+
+        }
+
+
+    }
+
+
 
     /**
      * SystemMessageBox is a private [Box] composable that is used internally to give the System level chat messages their gradient styling
