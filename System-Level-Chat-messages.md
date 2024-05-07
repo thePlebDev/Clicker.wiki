@@ -223,7 +223,7 @@ with(chatScope){
 
 /**
  * ChatScope contains all the System level(sent from the Twitch servers) chat messages used throughout the application. ChatScope
- * contains 7 properties
+ * contains 8 properties
  *
  * @param titleFontSize a [TextUnit] that is used to determine the the size of the messageType parameter used in all the composables
  * @param messageFontSize a [TextUnit] that is used to determine the the size of the message parameter used in all the composables
@@ -235,6 +235,7 @@ with(chatScope){
  * @property GiftSubMessages
  * @property AnonGiftMessages
  * @property JoinMessage
+ * @property ChatErrorMessage
  * */
 @Stable
 class ChatScope(
